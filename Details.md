@@ -27,14 +27,3 @@ engines, including VRML. And because of
 TalkWorld's unique client / server design changes
 can be made to the world without everyone being
 forced to download all of the software again.
-
-Why not explore some of the areas that make
-up TalkWorld;
-
-[The Church]
-[The Cinema]
-[The Museum of art]
-[The Science centre]
-[The Sports Centre]
-[The Tavern]
-[The Town hall]
